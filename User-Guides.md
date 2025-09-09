@@ -286,4 +286,4 @@ After completing your first channel:
 - **[Troubleshooting](Troubleshooting)**: Solve common issues
 - **[FAQ](FAQ)**: Find answers to frequently asked questions
 
-Ready to dive deeper? Check out the [Architecture Overview](Architecture-Overview.md) to understand how everything works under the hood.
+Ready to dive deeper? Check out the [Architecture Overview](Architecture-Overview) to understand how everything works under the hood.

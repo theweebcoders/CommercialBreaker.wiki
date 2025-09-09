@@ -267,7 +267,7 @@ pip install -r requirements.txt
 
 If issues persist:
 
-1. **Check FAQ**: Review [FAQ.md](FAQ.md) for additional solutions
+1. **Check FAQ**: Review [FAQ](FAQ) for additional solutions
 2. **Discord Community**: Join our [Discord](https://discord.gg/S7NcUdhKRD)
 3. **GitHub Issues**: Create an issue with detailed error information
 4. **Log Files**: Include relevant log files and error messages

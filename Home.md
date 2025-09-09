@@ -18,9 +18,10 @@ CommercialBreaker & Toonami Tools automate a continuous Toonami marathon by inte
 
 ## Quick Start
 
-1. **[Installation Guide](Installation-Guide.md)** - Get up and running quickly
-2. **[User Guides](User-Guides.md)** - Choose your interface and start creating
-3. **[Configuration](Configuration-Reference.md)** - Customize your setup
+1. **[Installation Guide](Installation-Guide)** - Get up and running quickly
+2. **[User Guides](User-Guides)** - Choose your interface and start creating
+3. **[Cutless Mode](Cutless)** - How to use virtual cuts instead of physical files
+4. **[Configuration](Configuration-Reference)** - Customize your setup
 
 ## Documentation Sections
 
