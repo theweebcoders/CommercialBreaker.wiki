@@ -12,15 +12,15 @@ CommercialBreaker & Toonami Tools automate a continuous Toonami marathon by inte
 - **Cutless Mode**: Preserve original files while adding virtual commercial breaks
 - **Toonami Tools**: Generate custom lineups with authentic bump integration
 - **Multiple Interfaces**: GUI (TOM), Web UI (Absolution), and CLI (Clydes)
+- **Multi‑Network Support**: Not just Toonami — switch the active network from the Advanced settings in TOM/Absolution or at Clydes startup
 - **Platform Support**: Works with DizqueTV and Tunarr for channel creation
 - **Plex Integration**: Seamless integration with your existing Plex library
 
 ## Quick Start
 
-1. **[Installation Guide](Installation-Guide)** - Get up and running quickly
-2. **[User Guides](User-Guides)** - Choose your interface and start creating
-3. **[Cutless Mode](Cutless)** - How to use virtual cuts instead of physical files
-4. **[Configuration](Configuration-Reference)** - Customize your setup
+1. **[Installation Guide](Installation-Guide.md)** - Get up and running quickly
+2. **[User Guides](User-Guides.md)** - Choose your interface and start creating
+3. **[Configuration](Configuration-Reference.md)** - Customize your setup
 
 ## Documentation Sections
 
