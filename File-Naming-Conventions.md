@@ -199,7 +199,6 @@ Networkless 7 0 Now Naruto Next Bleach Later One Piece 05.mp4
 | Double | `Next From`, `From` | Between two shows |
 | Triple | `Now`, `Next`, `Later` | Three-show lineup |
 
-
 ---
 
 ## Common Naming Mistakes
