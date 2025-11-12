@@ -42,6 +42,7 @@ CommercialBreaker & Toonami Tools automate a continuous Toonami marathon by inte
 
 ### Technical Documentation
 - **[Architecture Overview](Architecture-Overview)** - System design and components
+- **[S.A.R.A. Validation System](S.A.R.A-Validation-System)** - Database validation and diagnostics
 - **[API Reference](API-Reference)** - Technical implementation details
 - **[Component Documentation](Component-Documentation)** - Individual tool descriptions
 - **[Developer Guide](Developer-Guide)** - Contributing and development info
